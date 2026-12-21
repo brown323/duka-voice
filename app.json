@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "duka-voice",
+    "slug": "duka-voice",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Duka Voice uses the microphone to record sales by voice.",
+          "speechRecognitionPermission": "Duka Voice uses speech recognition to turn your spoken sale into a sales record."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Duka Voice uses the microphone to record sales by voice.",
+        "NSSpeechRecognitionUsageDescription": "Duka Voice uses speech recognition to turn your spoken sale into a sales record."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
